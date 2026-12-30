@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+venv/
+.venv/
+datasets/
+runs/
+*.cache
+last.pt
+*.log
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db

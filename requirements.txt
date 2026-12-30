@@ -1,0 +1,15 @@
+ultralytics
+torch
+torchvision
+opencv-python
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+streamlit
+plotly
+Pillow
+PyYAML
+roboflow
+ipykernel
